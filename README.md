@@ -1,4 +1,4 @@
-### Hi, I'm Chandrashekhar 👋
+### Hi, I'm Chandrashekhar Reddy 👋
 
 I build **privacy-first tools that run on your own device**: PDF and image tools in the browser, local RAG and AI evaluation in Python, and a calmer Android TV home screen. No uploads, no accounts, no tracking wherever I can avoid it.
 
