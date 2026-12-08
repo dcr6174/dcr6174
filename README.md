@@ -27,7 +27,6 @@ I build **privacy-first tools that run on your own device**: PDF and image tools
 - [**Photo Scrub**](https://github.com/dcr6174/photo-scrub): strip GPS and camera metadata, blur faces before sharing
 - [**Statement Lens**](https://github.com/dcr6174/statement-lens): categorise and chart a bank statement without uploading it
 - [**Receipt Split**](https://github.com/dcr6174/receipt-split): photograph a receipt, assign items, settle up
-- [**Cuttings**](https://github.com/dcr6174/cuttings): saved searches that catch up on their own ([live](https://dcr6174.github.io/cuttings/))
 
 #### 🧩 Extensions and devices
 - [**PRISM**](https://github.com/dcr6174/prism): 160 small browser tools in one local-first Chrome extension
